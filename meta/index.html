@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>林麻-醫學冷知識研究室｜Meta 發文工具隱私權政策與資料刪除說明</title>
+<style>
+  :root { --bg:#fbfaf7; --fg:#22272b; --muted:#5d666d; --line:#e2ded5; --accent:#2f6b4f; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#16191b; --fg:#e7e9ea; --muted:#a3abb1; --line:#2c3236; --accent:#7fc4a2; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.8 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:2.5rem max(16px, env(safe-area-inset-left)) 4rem; }
+  h1 { font-size:1.6rem; line-height:1.4; margin:0 0 .3rem; }
+  h2 { font-size:1.15rem; margin:2.2rem 0 .4rem; padding-top:1rem; border-top:1px solid var(--line); color:var(--accent); }
+  p, li { color:var(--fg); }
+  .meta { color:var(--muted); font-size:.92rem; }
+  a { color:var(--accent); }
+  .nav { margin:1rem 0; padding:.6rem .9rem; border:1px solid var(--line); border-radius:8px; font-weight:600; }
+  .note { padding:.8rem 1rem; border-left:4px solid #1877f2; background:rgba(24,119,242,.06); border-radius:6px; }
+  ol { padding-left:1.4rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>林麻-醫學冷知識研究室</h1>
+<p class="meta">Meta 發文工具「Wee Reels Publisher」隱私權政策與資料刪除說明｜最後更新:2026 年 12 月 17 日</p>
+<nav class="nav"><a href="#privacy">隱私權政策</a> ｜ <a href="#deletion">資料刪除說明</a> ｜ <a href="#terms">服務條款</a> ｜ <a href="#contact">聯絡方式</a> ｜ <a href="#english">English</a></nav>
+<p class="note">本工具透過 Meta 平台(Facebook 粉絲專頁、Instagram、Threads 的官方 API)發布內容,使用時同時適用 <a href="https://www.facebook.com/privacy/policy/" rel="noopener">Meta 隱私政策</a>與 <a href="https://developers.facebook.com/terms/" rel="noopener">Meta 平台使用條款</a>。</p>
+
+<p>本頁說明「林麻-醫學冷知識研究室」使用的內部發布工具「Wee Reels Publisher」(以下稱「本工具」)如何使用 Meta 平台的資料。本工具只供粉絲專頁與帳號的管理者本人使用,不對外提供服務、不開放其他使用者登入,也沒有供大眾使用的網站或應用程式介面。</p>
+
+<h2 id="privacy">隱私權政策</h2>
+<p><strong>用途。</strong>本工具只做以下幾件事:把管理者自己製作的短影音、影片與文字貼文,發布或排程到自己的 Facebook 粉絲專頁「林麻-醫學冷知識研究室」、Instagram 帳號 @linmalab 與 Threads 帳號 @linmalab;設定封面與說明文字;查詢自己已發布的貼文清單(避免重複發布);讀取自己貼文的整體成效數字;以及修改自己貼文的說明文字或排程時間。</p>
+<p><strong>取得的資料。</strong>本工具只取得授權帳號自己的資料:粉絲專頁與帳號的名稱與編號、自己貼文的編號、連結、說明文字、發布時間,以及平台提供的整體成效數字(例如觀看次數、觸及人數、按讚數的總計)。這些成效數字是加總後的統計,無法辨識個別使用者。</p>
+<p><strong>不取得的資料。</strong>本工具不蒐集、不保存觀眾、追蹤者、留言者或任何其他使用者的個人資料,不讀取私人訊息,不建立使用者名單,也不提供「使用 Facebook 登入」之類的登入功能。</p>
+<p><strong>保存方式。</strong>存取權杖以加密方式存放在管理者自己的 Google Cloud Secret Manager,不寫在公開的檔案裡,也不提供給任何第三方。貼文編號、連結與發布時間記錄在管理者自己的檔案中,只用於追蹤發布狀態。</p>
+<p><strong>分享與販售。</strong>本工具不分享、不出售、不轉移任何經由 Meta 平台取得的資料,也不用於廣告投放或建立受眾。</p>
+<p><strong>撤銷授權。</strong>管理者可隨時移除本工具的存取權,移除後本工具即無法再存取該粉絲專頁或帳號:</p>
+<ul>
+  <li>Facebook:「設定和隱私 → 設定 → 商業整合」(<a href="https://www.facebook.com/settings?tab=business_tools" rel="noopener">facebook.com/settings?tab=business_tools</a>),找到 Wee Reels Publisher 後按「移除」。</li>
+  <li>Instagram:「設定 → 網站權限 → 應用程式和網站」,在「使用中」找到 Wee Reels Publisher 後按「移除」。</li>
+  <li>Threads:「設定 → 帳號 → 網站權限 → 應用程式和網站」,同樣移除 Wee Reels Publisher。</li>
+</ul>
+
+<h2 id="deletion">資料刪除說明</h2>
+<p>本工具只保存兩類資料:① 存取權杖(存放在管理者的 Google Cloud Secret Manager);② 自己貼文的編號、連結、說明文字與發布時間(存放在管理者自己的檔案)。不保存任何觀眾或其他使用者的資料,因此一般使用者在本工具中沒有可供刪除的個人資料。</p>
+<p>如果您認為本工具保存了與您有關的資料,或您是授權帳號的管理者而想刪除資料,請照以下步驟:</p>
+<ol>
+  <li>來信到下方「聯絡方式」的信箱,主旨寫「資料刪除請求」,並說明您的 Facebook、Instagram 或 Threads 帳號名稱與想刪除的內容。</li>
+  <li>我們會在 7 天內回覆,並刪除存放的存取權杖與相關紀錄;刪除完成後會回信告知。</li>
+  <li>授權帳號的管理者也可以直接照上方「撤銷授權」的步驟移除本工具;授權撤銷或停止使用後,存放的資料最遲 30 天內刪除。</li>
+</ol>
+<p>已經發布在 Facebook、Instagram、Threads 上的貼文屬於各平台上的公開內容,可由管理者在各平台直接刪除。</p>
+
+<h2 id="terms">服務條款</h2>
+<p>本工具為管理者自用,不提供給第三方使用。使用本工具發布內容時,遵守 <a href="https://developers.facebook.com/terms/" rel="noopener">Meta 平台使用條款</a>、<a href="https://developers.facebook.com/devpolicy/" rel="noopener">開發人員政策</a>與各平台的社群守則。發布的內容為醫學史與醫學知識介紹,部分畫面為 AI 生成並依平台規定標示,不構成個人醫療建議,身體狀況請諮詢醫師。</p>
+
+<h2 id="contact">聯絡方式</h2>
+<p>對本政策或資料刪除有任何問題,請來信:lin.soon@gmail.com</p>
+
+<h2 id="english">English summary</h2>
+<p><strong>Wee Reels Publisher</strong> is an internal publishing tool used only by the administrator of the Facebook Page "林麻-醫學冷知識研究室" and the Instagram and Threads accounts @linmalab. It is not offered to the public and has no login for other users.</p>
+<p><strong>What it does.</strong> It publishes and schedules the administrator's own videos and posts to the administrator's own Page and accounts through the official Meta APIs, sets covers and captions, lists the administrator's own posts to avoid duplicates, reads aggregate insights of those posts, and edits their captions or scheduled times.</p>
+<p><strong>Data.</strong> It accesses only the authorized Page's and accounts' own data: names and IDs, the IDs, links, captions and publish times of their own posts, and aggregate metrics such as views and reach. It does not collect or store personal data of viewers, followers, commenters or any other users, does not read private messages, and does not share, sell or transfer any data obtained from Meta platforms.</p>
+<p><strong>Storage.</strong> Access tokens are stored encrypted in the administrator's own Google Cloud Secret Manager. Post IDs and publish times are kept in the administrator's own files for tracking only.</p>
+<p><strong>Data deletion.</strong> To request deletion, email lin.soon@gmail.com with the subject "Data deletion request" and your account name. We reply within 7 days and delete stored tokens and related records. The administrator can also remove the tool at any time under Facebook "Settings &gt; Business integrations", or Instagram and Threads "Settings &gt; Website permissions &gt; Apps and websites"; stored data is deleted within 30 days after access is revoked.</p>
+</main>
+</body>
+</html>
